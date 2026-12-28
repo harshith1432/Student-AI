@@ -1,5 +1,7 @@
 # STUDENT AI – The Never-Tired Student 🎓🤖
 
+[![CI](https://github.com/harshith1432/Student-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Student-AI/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 > "Teachers may get tired of giving work, but the Student AI never gets tired of doing it."
 
 Student AI is a production-ready, highly intelligent web application designed to simulate a perfect student. Whether it's writing assignments, solving complex problems, generating study notes, or drafting formal letters, Student AI handles it all instantly with multiple personalities and professional export options.
